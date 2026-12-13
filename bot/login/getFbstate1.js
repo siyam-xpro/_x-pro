@@ -25,7 +25,7 @@ async function checkAndSaveCookies(jar, headers, request) {
 		jar,
 		headers
 	});
-	// const path = resHome.request.uri.path;
+	// const path = 𝐑𝐉_𝐒𝐈𝐘𝐀𝐌.request.uri.path;
 	const referer = resHome.request.headers.referer || '';
 	if (referer.match(/checkpoint\/\d+/)) {
 		const codeCheckpoint = referer.match(/checkpoint\/(\d+)/)[1];
