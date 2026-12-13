@@ -1,6 +1,7 @@
 const { log } = global.utils;
 
 module.exports = async function ({ api, threadModel, userModel, dashBoardModel, globalModel, threadsData, usersData, dashBoardData, globalData, getText }) {
+	// 𝐑𝐉_𝐒𝐈𝐘𝐀𝐌
 	// This is where you can add your custom code to the bot.
 	// The bot will run this code every time it starts up (after logging in and loading data from the database).
 
