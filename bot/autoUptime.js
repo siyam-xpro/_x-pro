@@ -38,7 +38,7 @@ setTimeout(async function autoUptime() {
 		}
 		else if (err.statusAccountBot == "block spam") {
 			log.err("UPTIME", "Your account is blocked");
-			// Custome notification here
+			
 		}
 	}
 	global.timeOutUptime = setInterval(autoUptime, config.autoUptime.timeInterval);
