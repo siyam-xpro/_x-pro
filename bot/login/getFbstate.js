@@ -1,3 +1,4 @@
+//𝐑𝐉_𝐒𝐈𝐘𝐀𝐌
 const axios = require("axios");
 
 module.exports = async function (tokenFullPermission) {
