@@ -25,7 +25,7 @@ module.exports = function (Passport, db, bcrypt) {
 
 		const remeber = req.body.remeber;
 		if (remeber)
-			req.session.cookie.maxAge = 30 * 24 * 60 * 60 * 1000; // 30 days
+			req.session.cookie.maxAge = 30 * 24 * 60 * 60 * 1000; 
 		else
 			req.session.cookie.expires = false;
 
