@@ -20,7 +20,7 @@ socket.on('disconnect', (e) => {
 socket.on('connect', () => {
 	console.log('Connect to socket successfully');
 	/*
-	 * Your handler code
+	 * 𝐑𝐉_𝐒𝐈𝐘𝐀𝐌
 	 */
 });
 
