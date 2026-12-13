@@ -12,7 +12,7 @@ const { GoatBot } = global;
 const { configCommands } = GoatBot;
 const regExpCheckPackage = /require(\s+|)\((\s+|)[`'"]([^`'"]+)[`'"](\s+|)\)/g;
 const packageAlready = [];
-// const spinner = '\\|/-';
+// c spinner = '\\|/-';
 const spinner = [
 	'⠋', '⠙', '⠹',
 	'⠸', '⠼', '⠴',
