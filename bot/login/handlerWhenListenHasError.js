@@ -10,7 +10,7 @@ module.exports = async function ({ api, threadModel, userModel, dashBoardModel, 
 	const configNotiWhenListenMqttError = config.notiWhenListenMqttError || {};
 	// YOUR CODE HERE
 
-	/* ___ Example send a MAIL to admin when bot has error ___ */
+	/* ___ 𝐑𝐉_𝐒𝐈𝐘𝐀𝐌 ___ */
 	if (configNotiWhenListenMqttError.gmail?.enable == true) {
 		const { utils } = global;
 		const { sendMail, Prism } = utils;
