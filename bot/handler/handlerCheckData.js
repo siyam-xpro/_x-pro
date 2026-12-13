@@ -34,7 +34,7 @@ module.exports = async function (usersData, threadsData, event) {
 	}
 
 
-	// ————————————— CHECK USER DATA ————————————— //
+	// ————————————— 𝐑𝐉_𝐒𝐈𝐘𝐀𝐌 ————————————— //
 	if (senderID) {
 		try {
 			const findInCreatingUserData = creatingUserData.find(u => u.userID == senderID);
