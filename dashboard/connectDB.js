@@ -1,3 +1,4 @@
+//𝐑𝐉_𝐒𝐈𝐘𝐀𝐌
 const path = require("path");
 
 const dirConfig = path.join(`${__dirname}/../${process.env.NODE_ENV === 'development' ? 'config.dev.json' : 'config.json'}`);
